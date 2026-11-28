@@ -88,6 +88,9 @@ if (fs.existsSync(distDir)) {
   if (fs.existsSync(path.join(publicDir, '_redirects'))) {
     fs.copyFileSync(path.join(publicDir, '_redirects'), path.join(distDir, '_redirects'));
   }
+  if (fs.existsSync(path.join(publicDir, 'ads.txt'))) {
+    fs.copyFileSync(path.join(publicDir, 'ads.txt'), path.join(distDir, 'ads.txt'));
+  }
 }
 
-console.log('Generated sitemap.xml and robots.txt in public/ and dist/ successfully.');
+console.log('Generated sitemap.xml, robots.txt, and ads.txt in public/ and dist/ successfully.');
